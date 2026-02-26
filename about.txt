@@ -1,3 +1,4 @@
-Full Name: [Your Name]
-Branch: [Your Branch]
-Semester: [Current Semester]
+Name: Druthika
+Branch: CSE-AIDD
+USN: 24BTRAO054
+Semester: IV
